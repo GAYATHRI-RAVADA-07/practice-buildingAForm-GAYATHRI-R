@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Feedback Form</title>
+</head>
+<body>
+    <h1>Feedback Form</h1>
+    <form action="#" method="post">
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullName">Full Name</label><br>
+        <input 
+            type="text"
+            id="fullName"
+            name="fullName"
+            placeholder="Enter your full name"
+            minlength="3"
+            maxlength="50"
+            required>
+        <br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input 
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required>
+        <br><br>
+
+        <label for="password">Password:</label><br>
+        <input 
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            minlength="8"
+            required>
+        
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend>Feedback Details</legend>
+        <label for="category">Feedback Category:</label><br>
+        <select name="category" id="category" required>
+            <option value="" disabled>Select a category</option>
+            <option value="general" selected>General Feedback</option>
+            <option value="bug">Bug Report</option>
+            <option value="feature">Feature Request</option>
+            <option value="support">Customer Support</option>
+        </select>
+
+        <br><br>
+
+        <p>Preferred Contact Method:</p>
+
+        <input 
+            type="radio"
+            id="emailContact"
+            name="contatcMethod"
+            value="email"
+            checked>
+        <label for="emailContact">Email</label>
+
+        <input 
+            type="radio"
+            id="phoneContact"
+            name="contatcMethod"
+            value="phone">
+        <label for="phoneContact">Phone</label>
+
+        <input 
+            type="radio"
+            id="noContact"
+            name="contatcMethod"
+            value="none">
+        <label for="noContact">No Contact</label>
+
+        <br><br>
+
+        <p>Additional Features of Interest:</p>
+        <input 
+            type="checkbox"
+            id="newsletter"
+            name="features"
+            value="newsletter"
+            checked>
+        <label for="newsletter">Newsletter Updates</label><br>
+
+        <input 
+            type="checkbox"
+            id="mobileApp"
+            name="features"
+            value="darkMode">
+        <label for="darkMode">Dark Mode</label><br>
+
+        <input 
+            type="checkbox"
+            id="betaFeatures"
+            name="features"
+            value="betaFeatures">
+        <label for="betaFeatures">Beta Features</label>
+
+        <br><br>
+
+        <label for="comments">Comments:</label><br>
+        <textarea 
+            name="comments" 
+            id="comments"
+            rows="5"
+            cols="40"
+            placeholder="Share your feedback here..."
+            maxlength="500"
+            required></textarea>
+            
+    </fieldset>
+
+    <br>
+
+    <button type="submit">Submit Feedback</button>
+ </form>
+    
+</body>
+</html>
